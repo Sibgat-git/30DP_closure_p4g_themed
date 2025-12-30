@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+            background-attachment: fixed;
+            color: #fff;
+            min-height: 100vh;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(0,0,0,0.1) 0px,
+                rgba(0,0,0,0.1) 1px,
+                transparent 1px,
+                transparent 2px
+            );
+            pointer-events: none;
+            z-index: 1000;
+        }
+        nav {
+            background: linear-gradient(90deg, #FFD700 0%, #FFC800 50%, #FFD700 100%);
+            padding: 15px 30px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+            border-bottom: 4px solid #000;
+        }
+        nav a {
+            color: #000;
+            text-decoration: none;
+            padding: 10px 25px;
+            margin-right: 10px;
+            background-color: #000;
+            color: #FFD700;
+            border-radius: 0;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 18px;
+            letter-spacing: 2px;
+            border: 2px solid #000;
+            transition: all 0.3s;
+            text-transform: uppercase;
+        }
+        nav a:hover {
+            background-color: #FFD700;
+            color: #000;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+        }
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+            border: 3px solid #FFD700;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.2), inset 0 0 30px rgba(0,0,0,0.5);
+            position: relative;
+        }
+        .content::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            right: -3px;
+            bottom: -3px;
+            background: linear-gradient(45deg, #FFD700, transparent, #FFD700);
+            z-index: -1;
+        }
+        h1 {
+            color: #FFD700;
+            margin-bottom: 20px;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 42px;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 0 #000, 0 0 20px rgba(255, 215, 0, 0.5);
+            border-bottom: 3px solid #FFD700;
+            padding-bottom: 10px;
+        }
+        p {
+            line-height: 1.8;
+            font-size: 16px;
+            color: #e0e0e0;
+        }
+        ul {
+            background: rgba(255, 215, 0, 0.1);
+            padding: 20px 40px;
+            border-left: 4px solid #FFD700;
+            margin: 20px 0;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.3);
+        }
+        li {
+            padding: 10px 0;
+            color: #FFD700;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px #000;
+        }
+        .signature {
+            margin-top: 30px;
+            font-style: italic;
+            color: #888;
+            border-top: 1px solid #444;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/about">About</a>
+        <a href="/similarity">Text Similarity Checker</a>
+    </nav>
+    <div class="content">
+        <h1>My 30 Days of Python Journey</h1>
+        <p>
+            This is the end of my 30 Days of Python journey.
+            I worked hard and learned a lot of things.
+            I'm just starting out and still have a lot to learn.
+        </p>
+        <p>From the top of my mind, here's what I want to finish next:</p>
+        <ul>
+            <li>The NumPy, Pandas, Matplotlib tutorial</li>
+            <li>The Code with Mosh tutorial</li>
+            <li>The Complete Web Development Program by Programming Hero</li>
+            <li>Data visualization with astronomical data</li>
+        </ul>
+        <p class="signature">
+            I'm still learning web development - hoping for the best!
+        </p>
+    </div>
+</body>
+</html>
